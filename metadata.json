@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DocuVoice: Intelligent File Analyst",
+  "description": "An advanced document analysis tool that summarizes large files, answers questions via text and voice, and features a real-time conversational AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
